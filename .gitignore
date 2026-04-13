@@ -1,9 +1,26 @@
+# Python
 __pycache__/
 *.pyc
+*.pyo
 *.egg-info/
 dist/
 build/
+
+# Virtual environments
+.venv/
+venv/
+
+# Config (contains user identity)
 .env
+
+# Output artifacts
 downloads/
 *.html
-.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
