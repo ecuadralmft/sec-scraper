@@ -13,7 +13,6 @@ A command-line tool that downloads 424B2 pricing supplement filings (structured 
 - [Output](#output)
 - [Architecture](#architecture)
 - [Rate Limiting & Retry](#rate-limiting--retry)
-- [Running Tests](#running-tests)
 - [Contributing](#contributing)
 - [License](#license)
 

@@ -80,7 +80,7 @@ def request_with_retry(
                 time.sleep(BASE_BACKOFF * 2**attempt)
     if last_exc:
         raise last_exc
-    return resp  # type: ignore[possibly-undefined]
+    raise RuntimeError(f"Request to {url} failed after {MAX_RETRIES + 1} attempts")
 
 
 def throttle() -> None:
