@@ -204,22 +204,6 @@ After all retries are exhausted for a given identifier, the error is logged and 
 
 **"Not found" is expected.** Many identifiers may not have a corresponding 424B2 filing on EDGAR. These are logged as `not_found` — not treated as errors.
 
-## Running Tests
-
-```bash
-cd sec-scraper
-PYTHONPATH=src python -m unittest discover -s tests -v
-```
-
-Test coverage by module:
-
-| Test File | Covers | Tests |
-|-----------|--------|-------|
-| `test_identifiers.py` | ISIN/CUSIP classification, CSV parsing | 8 |
-| `test_client.py` | Retry logic, config loading, placeholder rejection | 7 |
-| `test_search.py` | URL construction, empty results, recency selection | 3 |
-| `test_downloader.py` | Output path formatting, file writing | 2 |
-
 ## Contributing
 
 1. Fork the repository
